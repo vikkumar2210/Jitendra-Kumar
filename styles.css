@@ -639,25 +639,6 @@ img {
   color: var(--text-muted);
 }
 
-.verified-pill {
-  margin-left: auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.28rem;
-  padding: 0.28rem 0.65rem;
-  border-radius: var(--radius-full);
-  background: var(--blue-50);
-  color: var(--blue-700);
-  font-size: 0.74rem;
-  font-weight: 700;
-  flex-shrink: 0;
-}
-
-[data-theme='dark'] .verified-pill {
-  background: rgba(59, 130, 246, 0.18);
-  color: #93c5fd;
-}
-
 /* =====================================================================
    SHARED SECTIONS
    ===================================================================== */
